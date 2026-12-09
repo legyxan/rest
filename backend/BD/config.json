@@ -1,0 +1,22 @@
+{
+  "listeners": [
+    {
+      "address": "0.0.0.0",
+      "port": 5555
+    }
+  ],
+  "db_clients": [
+    {
+      "name": "default",
+      "rdbms": "mysql",
+      "host": "127.0.0.1",
+      "port": 3306,
+      "dbname": "restaurant_db",
+      "user": "root",
+      "passwd": "root",
+      "characterSet": "utf8mb4",
+      "timeout": -1.0,
+      "auto_reconnect": true
+    }
+  ]
+}

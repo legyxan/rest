@@ -1,0 +1,15 @@
+[requires]
+drogon/1.9.12
+jwt-cpp/0.7.0
+nlohmann_json/3.11.3
+bzip2/1.0.8
+mariadb-connector-c/3.4.3
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[options]
+drogon/*:with_mysql=True
+drogon/*:with_orm=True
+drogon/*:with_ctl=True

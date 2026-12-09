@@ -39,6 +39,9 @@ coverage/
 # ==============================
 # C++ / Compiled files
 # ==============================
+# C++ backend build
+backend/BD/build/
+backend/BD/.vs/
 
 # Prerequisites
 *.d
